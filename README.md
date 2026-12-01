@@ -1,3 +1,8 @@
+<!-- project-header: one-line summary used by D:\INDEX.md -->
+> **scorp-salary-site** — Estimates a reasonable S-corp owner salary from BLS wage data (IRS cost approach)
+>
+> **Stack:** TypeScript · **Status:** active · **Repo:** [github.com/Fletch235/scorp-salary-site](https://github.com/Fletch235/scorp-salary-site)
+
 # S Corp Reasonable Salary Calculator
 
 A one-page static site. It estimates a reasonable W-2 salary for an S corp owner with the IRS cost approach: each role the owner fills is priced at the BLS wage for that occupation in their state, then summed.
