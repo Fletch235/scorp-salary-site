@@ -1,7 +1,7 @@
 <!-- project-header: one-line summary used by D:\INDEX.md -->
 > **scorp-salary-site** — Estimates a reasonable S-corp owner salary from BLS wage data (IRS cost approach)
 >
-> **Stack:** TypeScript · **Status:** active · **Repo:** [github.com/Fletch235/scorp-salary-site](https://github.com/Fletch235/scorp-salary-site)
+> **Stack:** TypeScript · **Status:** done · **Repo:** [github.com/Fletch235/scorp-salary-site](https://github.com/Fletch235/scorp-salary-site)
 
 # S Corp Reasonable Salary Calculator
 
